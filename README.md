@@ -31,7 +31,7 @@ Scan the code to open the live game, or [download the QR code](docs/play-qr.png)
 
 ## Run locally
 
-Clone this repository or download it as a ZIP from **Code → Download ZIP**. Open [`index.html`](index.html) in a browser. The game and artwork are bundled in that file, so gameplay works offline. External sources require an internet connection.
+Download **the-47-billion-crown.html** from the [latest GitHub release](https://github.com/daivik-debuger/the-47-billion-crown/releases/latest) and open it in a browser. If you have this repository on your computer, open [`index.html`](index.html) instead. The game and artwork are bundled in a single file, so gameplay works offline. External sources require an internet connection.
 
 ## Sources and credits
 
